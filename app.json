@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "AI Calorie Tracker",
+    "slug": "aicaltracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#16A34A"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yogipatel.aicaltracker",
+      "infoPlist": {
+        "NSCameraUsageDescription": "AI Calorie Tracker needs camera access to scan food photos and barcodes.",
+        "NSPhotoLibraryUsageDescription": "AI Calorie Tracker needs photo library access to analyze food images.",
+        "NSPhotoLibraryAddUsageDescription": "AI Calorie Tracker needs access to save photos."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#16A34A"
+      },
+      "package": "com.yogipatel.aicaltracker",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "AI Calorie Tracker needs camera access to scan food photos and barcodes."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "AI Calorie Tracker needs photo library access to analyze food images."
+        }
+      ]
+    ]
+  }
+}
